@@ -72,7 +72,10 @@ Esto ejecuta:
    * Base de datos: TiendaDB
    * Método de autenticación: Windows / SQL Server según tu configuración.
 
-3. Crear visualizaciones:
+3. Abrir el archivo Power BI desde el repositorio:
+   * [Abrir dashboard Power BI](dashboards/ApiTienda.pbix)
+
+4. Visualizaciones incluidas:
    * Ventas por categoría
    * Categorías por mes
    * Cliente que más compra
@@ -97,6 +100,9 @@ ETL_Tienda/
 │  ├─ top5.sql         # Top 5 de clientes
 │  └─ ventas_totales.sql # Ventas totales
 │
+├── dashboards/        # Archivos de Power BI
+│ └── ApiTienda.pbix
+│
 └─ api/
    ├─ __init__.py
    ├─ queries.py       # Consultas SQL predefinidas
@@ -108,6 +114,7 @@ ETL_Tienda/
 ## 🤝 Contribuciones
 
 1.Haz un fork del repositorio.
+
 2.Crear una rama nueva:
 ```bash
 git checkout -b feature/nueva-funcionalidad
